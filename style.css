@@ -353,7 +353,7 @@ button {
 		top: 0;
 		bottom: 0;
 		gap: 60px;
-		right: 160px;
+		right: 170px;
 		width: 60%;
 		justify-content: space-between;
 		padding-inline: 16px;
@@ -388,7 +388,7 @@ button {
 		padding-top: 11px;
 	}
 	.header__container {
-		position: relative;
+/*		position: relative;*/
 		height: 106px;
 	}
 
